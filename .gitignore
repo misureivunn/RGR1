@@ -1,0 +1,23 @@
+# Build artifacts
+build/
+*.o
+*.so
+*.a
+
+# Executables
+encryption_app
+encryption_app_static
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*~
+
+# CodeQL
+_codeql_detected_source_root
+_codeql_build_dir/
